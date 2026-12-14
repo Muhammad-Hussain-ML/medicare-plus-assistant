@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+pydantic>=2
+python-dotenv
+google-generativeai
+qdrant-client
+langchain
+langchain-community
+langchain-text-splitters
+pypdf
+streamlit
+requests
